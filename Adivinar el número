@@ -1,0 +1,73 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Main.java to edit this template
+ */
+package adivinar.el.numero;
+
+import java.util.Random;
+import java.util.Scanner;
+
+/**
+ *
+ * @author enriq
+ */
+public class AdivinarElNumero {
+
+    /**
+     * @param args the command line arguments
+     */
+    public static void main(String[] args) {
+       Scanner sc = new Scanner(System.in);
+        int secreto = new Random().nextInt(100) + 1;
+        int intento = 0;
+
+        System.out.println("Adivina el número entre 1 y 100");
+        while (intento != secreto) {
+            System.out.print("Tu apuesta: ");
+            intento = sc.nextInt();
+            if (intento < secreto) System.out.println("Muy bajo");
+            else if (intento > secreto) System.out.println("Muy alto");
+        }
+        System.out.println("¡Felicidades! Acertaste.");
+    }
+}
+  run:
+Adivina el n�mero entre 1 y 100
+Tu apuesta: 90
+Muy alto
+Tu apuesta: 98
+Muy alto
+Tu apuesta: 89
+Muy alto
+Tu apuesta: 80
+Muy alto
+Tu apuesta: 34
+Muy alto
+Tu apuesta: 34
+Muy alto
+Tu apuesta: 67
+Muy alto
+Tu apuesta: 100
+Muy alto
+Tu apuesta: 101
+Muy alto
+Tu apuesta: 135
+Muy alto
+Tu apuesta: 477
+Muy alto
+Tu apuesta: 457
+Muy alto
+Tu apuesta: 456
+Muy alto
+Tu apuesta: 97
+Muy alto
+Tu apuesta: 556
+Muy alto
+Tu apuesta: 88
+Muy alto
+Tu apuesta: 5
+Muy bajo
+
+Tu apuesta: 8
+�Felicidades! Acertaste.
+BUILD SUCCESSFUL (total time: 1 minute 5 seconds)
